@@ -1,6 +1,6 @@
 # Vectali CLI
 
-Convert images and download SVG/PDF/EPS/DXF using existing Vectali API credits. No purchases, no automatic retries. Node.js 26+.
+Convert images and download SVG/PDF/EPS/DXF using existing Vectali API credits. No purchases, no automatic retries. Node.js 20+.
 
 ```sh
 git clone https://github.com/vectali/vectali-cli.git
@@ -11,4 +11,4 @@ node dist/cli.js convert logo.png --idempotency-key your-request-uuid -o logo.sv
 node dist/cli.js download CONVERSION_UUID --format pdf -o logo.pdf
 ```
 
-Run `node dist/cli.js --help` for options. The request key is printed before upload; reuse it with the same bytes after an uncertain network failure. Existing output files are never overwritten. Limits: 10 MiB, 4 million pixels, 4096 per side. A successful conversion spends one existing API credit; downloads do not. [API keys](https://app.vectali.com/api) · [Generation source](https://github.com/vectali/api-tooling).
+Run `node dist/cli.js --help` for options. The request key is printed before upload; reuse it with the same bytes after an uncertain network failure. Convert saves <input-basename>.svg beside the input by default. Use -o - to write only SVG to stdout (metadata goes to stderr). The destination is reserved before upload; existing files are never overwritten. Health works without VECTALI_API_KEY. Limits: 10 MiB, 4 million pixels, 4096 per side. A successful conversion spends one existing API credit; downloads do not. [API keys](https://app.vectali.com/api) · [Generation source](https://github.com/vectali/api-tooling).
