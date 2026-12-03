@@ -6,7 +6,7 @@
   "description": "Convert images and download vectors from your terminal.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vectali/vectali-cli.git"
+    "url": "git+https://github.com/vectali/vectali-cli.git"
   },
   "bin": {
     "vectali": "dist/cli.js"
@@ -27,5 +27,20 @@
   "devDependencies": {
     "typescript": "5.9.3",
     "@types/node": "20.19.43"
+  },
+  "homepage": "https://vectali.com",
+  "bugs": {
+    "url": "https://github.com/vectali/vectali-cli/issues"
+  },
+  "keywords": [
+    "vectali",
+    "vectorization",
+    "raster-to-vector",
+    "svg",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }

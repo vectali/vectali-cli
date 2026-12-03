@@ -1,3 +1,11 @@
+<a href="https://vectali.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vectali/.github/main/assets/vectali-logo-dark.svg#gh-dark-mode-only">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vectali/.github/main/assets/vectali-logo-light.svg#gh-light-mode-only">
+    <img alt="Vectali" width="240" src="https://raw.githubusercontent.com/vectali/.github/main/assets/vectali-logo-light.svg">
+  </picture>
+</a>
+
 # Vectali CLI
 
 Convert raster images to SVG, PDF, EPS, and DXF straight from your terminal or CI scripts. Requires Node.js 20+.
