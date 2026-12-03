@@ -8,7 +8,7 @@
 
 # Vectali CLI
 
-Convert raster images to SVG and download SVG, PDF, EPS, or DXF from your terminal.
+Convert raster images to SVG and download SVG, PDF, EPS, or DXF from your terminal. The CLI has no external runtime dependencies.
 
 [Docs](https://vectali.com/docs/) · [API Keys](https://app.vectali.com/api) · [Pricing](https://vectali.com/pricing/#api)
 
