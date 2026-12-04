@@ -14,13 +14,7 @@ Convert raster images to SVG and download SVG, PDF, EPS, or DXF from your termin
 
 ## Quickstart
 
-Use Node.js 20+ and set `VECTALI_API_KEY` in your environment to convert images or access your account.
-
-```sh
-npx github:vectali/vectali-cli convert logo.png -o logo.svg
-```
-
-Once the package is published to npm, run it directly or install it globally as `vectali`.
+Use Node.js 20+ and set `VECTALI_API_KEY` in your environment to convert images or access your account. Run directly with `npx` or install globally:
 
 ```sh
 npx @vectali/cli convert logo.png -o logo.svg
