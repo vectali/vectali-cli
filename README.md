@@ -30,9 +30,22 @@ npm i -g @vectali/cli
 | `convert <file> [-o path] [--idempotency-key key]` | Saves SVG beside the input by default. Use `-o -` for SVG on stdout and metadata on stderr. |
 | `download <id> --format <format> -o <path>` | Downloads SVG, PDF, EPS, or DXF from a saved conversion without using a credit. |
 
-## Limits and idempotency
+## Pricing
 
-- Each account includes **3 free hosted API trial conversions**. Images can be up to **10 MiB** and **4 MP** (4,096 pixels per side).
-- The CLI prints the `Idempotency-Key` before uploading. After an interrupted upload, retry with `--idempotency-key` using that same key and the same image bytes.
+Every verified account includes **3 free lifetime hosted trial conversions**. No credit card required.
+
+[Monthly API plans](https://vectali.com/pricing/#api) range from **$19/month for 500 conversions** (about $0.038 per image) to **$1,199/month for 100,000 conversions** (about $0.012 per image). These rates assume you use the full monthly allowance. The REST API, SDKs, CLI, and MCP share one allowance.
+
+One credit covers one successful new conversion. Failed conversions use no credits. Stored conversions include **SVG, PDF, EPS, and DXF** downloads. With `store=false`, you get the SVG immediately and cannot download any format later.
+
+## Image limits
+
+The hosted API and remote MCP accept PNG, JPG, GIF, BMP, and WebP files up to **10 MiB**, **36 MP**, and **8,192 px per side**. If an image exceeds **4 MP** or **4,096 px per side**, the service automatically resizes it to fit both limits before tracing.
+
+## Storage and retries
+
+Use `vectali convert logo.png --no-store` to save the SVG locally without storing the conversion on Vectali.
+
+The CLI prints the `Idempotency-Key` before uploading. For stored conversions, retry an interrupted upload with `--idempotency-key` using the same key, image bytes, and cleanup options.
 
 Licensed under [Apache-2.0](./LICENSE).
